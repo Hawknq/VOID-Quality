@@ -93,6 +93,8 @@ Sayfaları yenilemene gerek yok, eklenti açık sekmelere kendiliğinden bağlan
 | Betik ekleme | Kurulumdan önce açık olan sekmelere bağlanmak |
 | Sekme sesi yakalama | Yalnızca Güçlü mod için |
 
+Ayrıntılar için [Gizlilik politikası](PRIVACY.md).
+
 ## Sık sorulanlar
 
 <details>
@@ -131,6 +133,7 @@ VOID Quality **açık kaynak değildir**. Kişisel kullanım için ücretsizdir.
 - [LICENSE](LICENSE): Tescilli yazılım lisansı
 - [EULA.txt](EULA.txt): Son kullanıcı lisans sözleşmesi
 - [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
+- [PRIVACY.md](PRIVACY.md): Gizlilik politikası
 
 ---
 
