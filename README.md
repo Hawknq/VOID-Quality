@@ -3,6 +3,15 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Hawknq"><b>Profil</b></a> ·
+  <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition">Premium</a> ·
+  <a href="https://github.com/Hawknq/VOID-Quality">Quality</a> ·
+  <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
+  <a href="https://hawkingunion.space">Botlar</a> ·
+  <a href="https://discord.gg/hawkingunion">Discord</a>
+</p>
+
+<p align="center">
   <b>YouTube kalite ve sekme ses kontrolü</b> · Chrome / Brave / Opera eklentisi<br>
   FPS'e göre otomatik kalite, her sekmeye ayrı %600 ses, hız ve ses hafızası, görüntü iyileştirme.
 </p>
