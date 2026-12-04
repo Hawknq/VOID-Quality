@@ -13,12 +13,12 @@
 
 <p align="center">
   <b>YouTube kalite ve sekme ses kontrolü</b> · Chrome / Brave / Opera eklentisi<br>
-  FPS'e göre otomatik kalite, her sekmeye ayrı %600 ses, hız ve ses hafızası, görüntü iyileştirme.
+  FPS'e göre otomatik kalite, her sekmeye ayrı %600 ses, ses dengeleyici, otomatik altyazı, hız ve ses hafızası, görüntü iyileştirme.
 </p>
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.3.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.4.0-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -72,10 +72,12 @@
 - **Klavye kısayolları:** `Alt+Shift+↑` / `↓` sesi ±%25 değiştirir, `Alt+Shift+0` %100'e sıfırlar; sayfada küçük bir ses göstergesi çıkar. Tuşlar `chrome://extensions/shortcuts` sayfasından değiştirilebilir.
 - **Uyarısız mod:** Ses doğrudan sayfadaki videoya uygulanır, "bu sekme paylaşılıyor" uyarısı çıkmaz. Ayar, sayfa yenilense de o sekmede kalır. YouTube, Twitch, Kick ve çoğu sitede çalışır.
 - **Güçlü mod:** Spotify, Netflix gibi şifreli seslerde kendiliğinden devreye girer.
+- **Ses dengeleyici:** Kapalı / Yumuşak / Güçlü. Videolar arası ses farkını eşitler, ani yüksek sesleri bastırır. Açıkken ses çalan her videoya uygulanır ve sekme ses çubuğuyla birlikte çalışır. Şifreli seslerde uyarısız modda çalışmaz.
 
 ### ⏩ Oynatma
 - **Hız hafızası:** 0.75× – 4× arasında seçtiğin hız her videoda korunur.
 - **Kanal başına ses hafızası:** Her YouTube kanalı için ses seviyesini hatırlar.
+- **Otomatik altyazı:** Video açılınca seçtiğin dilde altyazıyı açar. O dilde yoksa otomatik altyazıyı, o da yoksa (istersen) YouTube'un çevirisini dener. Boyut ayarlanabilir. Her video için bir kez uygulanır; elle kapatırsan karışmaz. Shorts ve altyazısız videoda çalışmaz.
 
 ### 🎨 Görüntü
 - **Canlı / Sinema / Gece / Keskin** hazır ayarları ya da parlaklık, kontrast, doygunluk ve keskinlik ile kendi ayarın.

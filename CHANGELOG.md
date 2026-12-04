@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## v1.4.0
+- **Ses dengeleyici:** SES sekmesinde Kapalı / Yumuşak / Güçlü. Videolar arası ses farkını eşitler, ani yüksek sesleri bastırır; sekme ses çubuğuyla birlikte çalışır. Uyarısız ve Güçlü modda geçerli.
+- **Otomatik altyazı:** OYNATMA sekmesinde dil, "yoksa çevir" ve boyut seçeneği. Seçtiğin dilde altyazıyı, yoksa otomatik altyazıyı, yoksa çeviriyi dener. Her video için bir kez uygulanır; elle değiştirirsen karışmaz.
+- Ayar yedeği yeni ayarları da içerir (gelen veri doğrulanır).
+- Mevcut kalite, ses ve görüntü mantığı değişmedi; yeni izin yok.
+
 ## v1.3.0
 - **Yeni logo ve tasarım:** vizör köşeleri + yükselen kalite çubukları; popup'ta ikonlu sekmeler, yenilenmiş başlık.
 - **Kalite merdiveni:** vizörde o anki kalite ve hedef kalite basamak olarak gösterilir.
