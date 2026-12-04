@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="VOID Quality" width="100%">
+  <img src="images/hero.png" alt="VOID Quality'yi indir" width="100%">
 </p>
 
 <p align="center">
@@ -25,12 +25,17 @@
 </p>
 
 <p align="center">
-  <a href="VOID-Quality.zip"><b>⬇ Eklentiyi indir (VOID-Quality.zip)</b></a>
+  <a href="VOID-Quality.zip"><img src="images/cta.png" alt="VOID Quality’yi indir" width="420"></a>
+</p>
+
+<p align="center">
+  <img src="images/divider.svg" alt="" width="100%">
 </p>
 
 ---
 
-## Ekran görüntüleri
+<img src="images/t-ekran.png" alt="" width="100%">
+
 
 | Kalite | Ses | Görüntü |
 | :---: | :---: | :---: |
@@ -42,7 +47,14 @@
 
 > Ekran görüntülerindeki video başlıkları ve sekmeler örnek veridir.
 
-## Özellikler
+<img src="images/t-ozellik.png" alt="" width="100%">
+
+<p align="center">
+  <img src="images/cards.png" alt="Özellikler" width="100%">
+</p>
+
+<img src="images/t-detay.png" alt="" width="100%">
+
 
 ### 🎞️ Kalite
 - **FPS'e göre iki ayrı hedef:** 50–60 FPS videolar (oyun, spor) ve 24–30 FPS videolar (vlog, film) için ayrı kalite seç. Örneğin akıcı videolar 1080p, diğerleri en yüksek.
@@ -75,7 +87,8 @@
 - **Ayar yedeği:** Ayarları kopyala, başka tarayıcıda yapıştırıp yükle (veri dışarı gönderilmez).
 - Koyu, sade **VOID** tasarımı ve tamamen Türkçe arayüz.
 
-## Kurulum
+<img src="images/t-kurulum.png" alt="" width="100%">
+
 
 > ⚠️ Eklenti, seçtiğin klasörden çalışır. Klasörü silersen, taşırsan ya da adını değiştirirsen eklenti çalışmaz. **İndirilenler** yerine kalıcı bir yer seç (ör. `Belgeler\VOID-Quality`).
 
@@ -108,7 +121,8 @@ Sayfaları yenilemene gerek yok, eklenti açık sekmelere kendiliğinden bağlan
 
 Ayrıntılar için [Gizlilik politikası](PRIVACY.md).
 
-## Sık sorulanlar
+<img src="images/t-sss.png" alt="" width="100%">
+
 
 <details>
 <summary><b>"Dosyanıza erişilemedi (ERR_FILE_NOT_FOUND)" hatası</b></summary>
