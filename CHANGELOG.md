@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v1.4.1
+- **Brave, Chrome ve Opera uyumu:** manifest'e en düşük Chromium sürümü eklendi (116; sekme sesi yakalama bunu ister). Kurulum adımları üç tarayıcı için yazıldı. Kod ve izinler değişmedi.
+
 ## v1.4.0
 - **Ses dengeleyici:** SES sekmesinde Kapalı / Yumuşak / Güçlü. Videolar arası ses farkını eşitler, ani yüksek sesleri bastırır; sekme ses çubuğuyla birlikte çalışır. Uyarısız ve Güçlü modda geçerli.
 - **Otomatik altyazı:** OYNATMA sekmesinde dil, "yoksa çevir" ve boyut seçeneği. Seçtiğin dilde altyazıyı, yoksa otomatik altyazıyı, yoksa çeviriyi dener. Her video için bir kez uygulanır; elle değiştirirsen karışmaz.
