@@ -9,7 +9,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.2.4-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.3.0-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -39,6 +39,8 @@
 - **FPS'e göre iki ayrı hedef:** 50–60 FPS videolar (oyun, spor) ve 24–30 FPS videolar (vlog, film) için ayrı kalite seç. Örneğin akıcı videolar 1080p, diğerleri en yüksek.
 - **4K, 1440p, 1080p … 240p** ya da *En yüksek* seçeneği. Seçtiğin kalite videoda yoksa en yakın **düşük** kalite seçilir.
 - **Premium kaliteyi tercih et:** "1080p Premium" (yüksek bit hızı) varsa onu seçer.
+- **Hızlı profiller:** Oyun, Film, Maksimum ve Tasarruf; tek tıkla iki kalite hedefini ve Premium tercihini ayarlar.
+- **Kalite merdiveni:** Popup'taki vizörde o anki kalite ve hedef kalite basamak olarak görünür.
 - Video açılınca bir kez ayarlanır. Sonradan elle değiştirirsen eklenti karışmaz.
 - Simgedeki rozet o anki kaliteyi gösterir (örn. `1080`).
 
@@ -46,11 +48,12 @@
 - Her sekmenin sesi **%0–600** arasında ayrı ayrı ayarlanır.
 - **Varsayılan / Konuşma / Bas** ses profilleri.
 - **Ses çalan sekmeler listesi:** Diğer sekmelerin sesini o sekmeye geçmeden ayarla.
+- **Klavye kısayolları:** `Alt+Shift+↑` / `↓` sesi ±%25 değiştirir, `Alt+Shift+0` %100'e sıfırlar; sayfada küçük bir ses göstergesi çıkar. Tuşlar `chrome://extensions/shortcuts` sayfasından değiştirilebilir.
 - **Uyarısız mod:** Ses doğrudan sayfadaki videoya uygulanır, "bu sekme paylaşılıyor" uyarısı çıkmaz. Ayar, sayfa yenilense de o sekmede kalır. YouTube, Twitch, Kick ve çoğu sitede çalışır.
 - **Güçlü mod:** Spotify, Netflix gibi şifreli seslerde kendiliğinden devreye girer.
 
 ### ⏩ Oynatma
-- **Hız hafızası:** 1× – 3× arasında seçtiğin hız her videoda korunur.
+- **Hız hafızası:** 0.75× – 4× arasında seçtiğin hız her videoda korunur.
 - **Kanal başına ses hafızası:** Her YouTube kanalı için ses seviyesini hatırlar.
 
 ### 🎨 Görüntü
@@ -60,6 +63,7 @@
 ### ⚙️ Genel
 - **Shorts**, **gömülü videolar** ve **mini oynatıcı** desteği.
 - Video köşesinde kalite yazısı (OSD).
+- **Ayar yedeği:** Ayarları kopyala, başka tarayıcıda yapıştırıp yükle (veri dışarı gönderilmez).
 - Koyu, sade **VOID** tasarımı ve tamamen Türkçe arayüz.
 
 ## Kurulum
