@@ -11,7 +11,8 @@ VOID Quality, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı ek
 Aşağıdakiler yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local`) tutulur ve cihazınızdan çıkmaz:
 - Kalite, hız, görüntü ve genel ayarlarınız;
 - YouTube kanalı başına hatırlanan ses seviyeleri;
-- Sekme başına ses ayarları.
+- Sekme başına ses ayarları;
+- Kaydettiğin ses ayarı (ses seviyesi, ekolayzır ve "bu site için" kaydettiysen o sitenin adı). Hepsi yalnızca cihazında kalır; istediğin zaman silebilirsin.
 
 Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 

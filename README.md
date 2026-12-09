@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.4.1-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.5.0-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -70,6 +70,7 @@
 - **Varsayılan / Konuşma / Bas** ses profilleri.
 - **Ses çalan sekmeler listesi:** Diğer sekmelerin sesini o sekmeye geçmeden ayarla.
 - **Klavye kısayolları:** `Alt+Shift+↑` / `↓` sesi ±%25 değiştirir, `Alt+Shift+0` %100'e sıfırlar; sayfada küçük bir ses göstergesi çıkar. Tuşlar `chrome://extensions/shortcuts` sayfasından değiştirilebilir.
+- **Kayıtlı ses:** Sesi ve ekolayzırı ayarla, **TÜM SİTELER İÇİN KAYDET** ya da **BU SİTE İÇİN KAYDET**'e bas. Kaydettiğin ayar, açtığın her yeni sayfada kendiliğinden uygulanır; tarayıcıyı kapatıp açsan da kalır. Site kaydı, tüm siteler kaydından önce gelir. Bir sekmede elle değiştirirsen o sekme kendi ayarını kullanır; **%100'e sıfırla** o sekmede kaydı kapatır. Kayıtlar × ile silinir ve ayar yedeğine dahildir.
 - **Uyarısız mod:** Ses doğrudan sayfadaki videoya uygulanır, "bu sekme paylaşılıyor" uyarısı çıkmaz. Ayar, sayfa yenilense de o sekmede kalır. YouTube, Twitch, Kick ve çoğu sitede çalışır.
 - **Güçlü mod:** Spotify, Netflix gibi şifreli seslerde kendiliğinden devreye girer.
 - **Ses dengeleyici:** Kapalı / Yumuşak / Güçlü. Videolar arası ses farkını eşitler, ani yüksek sesleri bastırır. Açıkken ses çalan her videoya uygulanır ve sekme ses çubuğuyla birlikte çalışır. Şifreli seslerde uyarısız modda çalışmaz.
@@ -115,7 +116,7 @@ Sayfaları yenilemene gerek yok, eklenti açık sekmelere kendiliğinden bağlan
 
 | İzin | Ne için |
 | --- | --- |
-| Depolama | Ayarları ve sekme ses seviyelerini kaydetmek |
+| Depolama | Ayarları, sekme ses seviyelerini ve kayıtlı sesi (site adı + ses/ekolayzır değeri) kaydetmek |
 | Sekmeler | Ses çalan sekmeleri listelemek |
 | Tüm siteler | Sayfadaki sese ses ayarı uygulamak (kalite özellikleri yalnızca youtube.com'da çalışır) |
 | Betik ekleme | Kurulumdan önce açık olan sekmelere bağlanmak |
