@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## v1.6.0
+- **Otomatik sinema modu:** OYNATMA sekmesinde yeni anahtar. Video sayfası açılınca YouTube'un sinema moduna geçer; zaten sinemadaysa ya da pencere darsa dokunmaz.
+- **Sonraki videoyu otomatik oynatma:** YouTube'un "Otomatik oynat" anahtarını kapatır.
+- İkisi de her video için bir kez uygulanır (sonra elle değiştirirsen karışmaz), reklam sürerken bekler, Shorts ve gömülü videolarda çalışmaz. Açıkken ayarı değiştirince hemen uygulanır.
+- OYNATMA sekmesi bölümlere ayrıldı: Hız ve ses · Sinema ve otomatik oynatma · Otomatik altyazı.
+- Ayar yedeği yeni ayarları da içerir (gelen veri doğrulanır). Yeni izin yok.
+
 ## v1.5.0
 - **Kayıtlı ses:** SES sekmesinde ses seviyesi ve ekolayzırı **tüm siteler** ya da **yalnızca o site** için kaydet. Kayıt, açtığın her yeni sayfada ve yenilemede kendiliğinden uygulanır; tarayıcıyı kapatıp açsan da kalır.
 - Öncelik: sekmede elle yaptığın ayar, sonra site kaydı, sonra tüm siteler kaydı. **%100'e sıfırla** o sekmede kaydı kapatır.
