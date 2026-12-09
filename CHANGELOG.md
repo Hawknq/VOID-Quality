@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## v1.5.0
+- **Kayıtlı ses:** SES sekmesinde ses seviyesi ve ekolayzırı **tüm siteler** ya da **yalnızca o site** için kaydet. Kayıt, açtığın her yeni sayfada ve yenilemede kendiliğinden uygulanır; tarayıcıyı kapatıp açsan da kalır.
+- Öncelik: sekmede elle yaptığın ayar, sonra site kaydı, sonra tüm siteler kaydı. **%100'e sıfırla** o sekmede kaydı kapatır.
+- Kayıtlar popup'ta görünür, × ile silinir; Alt+Shift+↑/↓ kısayolları kayıtlı sesten devam eder.
+- Ayar yedeği kayıtlı sesleri de içerir (gelen veri doğrulanır, en fazla 200 site).
+- Kayıtlı ses uyarısız modda uygulanır. Şifreli seslerde (Spotify, Netflix) uyarı çıkar ve Güçlü mod önerilir; Güçlü mod tarayıcı kuralı gereği kendiliğinden başlamaz.
+- Yeni izin yok; veriler yalnızca tarayıcının yerel depolamasında.
+
 ## v1.4.1
 - **Brave, Chrome ve Opera uyumu:** manifest'e en düşük Chromium sürümü eklendi (116; sekme sesi yakalama bunu ister). Kurulum adımları üç tarayıcı için yazıldı. Kod ve izinler değişmedi.
 
