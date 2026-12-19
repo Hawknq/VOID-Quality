@@ -1,5 +1,41 @@
 # Sürüm notları
 
+## v2.0.0
+- **Canlı arayüz:** Popup başlığındaki logoda kalite çubukları sırayla yükselir; sekme geçişleri yumuşak, düğmelere basış hissi eklendi. Sistemde "hareketi azalt" açıksa hepsi kapanır.
+- **Kanala özel ayarlar:** Kalite sekmesinde kanal adıyla kayıt; o kanalın videolarında kendi kalite, hız, intro ve outro atlama değerleri geçerli olur.
+- **Intro / outro atlama:** Kanal için saniye cinsinden; outro'da video bitmeden önce son kısmı atlar.
+- **A-B döngüsü:** Oynatıcıda yeni düğme (veya Alt+Shift+A): iki noktayı işaretle, arası döngüde oynasın.
+- **Canlıda geri sar:** Canlı yayında oynatıcıda geri sarma düğmeleri (Alt+Shift+J); Yayın sekmesinden açılıp kapanır.
+- **Canlı sohbet süzgeci:** Yayın sekmesinde sohbeti kelimeye göre gizle/göster (Türkçe büyük-küçük harf farkına duyarlı).
+- **Kısayol tuşları ayarlanabilir:** Genel sekmesinde canlıya at, A-B ve geri sar için harf seç (tek harf, çakışma denetimli).
+- **Ayar yedeği genişledi:** Kanal ayarları ve yeni seçenekler yedeğe girer; içe aktarırken denetlenir.
+
+## v1.9.0
+- Yayın sekmesi: **Duraklatıp dönünce canlıya at** seçeneği (10 sn'den uzun beklersen; varsayılan kapalı) ve **Alt+Shift+L** kısayolu.
+
+## v1.8.1
+- Yayın sekmesi: yetişme hızı seçilebilir (1.05× / 1.08× / 1.15×) ve sekmenin üstünde canlı durum satırı (yayından kaç sn geride, yetişiliyor mu).
+- Tam hata taraması yapıldı; kod hatası çıkmadı. Ayar yedeği yeni ayarları da kapsıyor.
+
+## v1.8.0
+- **Yeni "Yayın" sekmesi:** canlı yayınlar için CANLI / gecikme düğmesi, otomatik yetişme (hafif hızlanma) ve canlıya özel kalite hedefi.
+- Hepsi yalnızca canlı yayında çalışır; normal videolar ve mevcut ayarlar değişmedi. Otomatik yetişme varsayılan kapalı.
+
+## v1.7.0
+- **Fare tekerleği:** Alt+tekerlek ses, Shift+tekerlek hız (0.25×–16×). Varsayılan kapalı.
+- **Hız 16×'e kadar:** popup'ta 8× ve 16× düğmeleri.
+- **Oynatıcıda ekran görüntüsü ve döngü düğmeleri** (Ayarlar → Oynatma'dan kapatılabilir).
+- **Shorts'u gizle** ve **arka planda duraklat** (ikisi de varsayılan kapalı).
+- **Deneysel kodek ayarı:** H.264 kullan ya da 60 FPS biçimlerini kapat (sayfa yenilenince etkili; varsayılan kapalı).
+- Mevcut ayarlar ve davranışlar değişmedi; yeni ayarlar kapalı ya da zararsız varsayılanlarla gelir.
+
+## v1.6.2
+- **Güçlü modda tam ekran:** Chrome, sekmenin sesi yakalanırken (Netflix, Prime Video gibi şifreli sitelerde kullanılan Güçlü mod) sayfadaki tam ekranı yalnızca sekme alanında gösterir; pencere tam ekran olmaz. Eklenti artık yakalanan sekmede tam ekran açılınca pencereyi de tam ekrana alır, kapanınca eski durumuna (normal/büyütülmüş) döndürür. Zaten tam ekrandaysan karışmaz. Yeni izin yok.
+
+## v1.6.1
+- **Netflix, Prime Video ve diğer şifreli (DRM) sitelerde ses düzeltmesi:** Şifreli yayın yapan sitelerde (Netflix, Prime Video, Disney+, Max, Hulu, Apple TV, Spotify ve benzerleri) uyarısız mod artık videoya hiç bağlanmaz; bağlansa ses susuyordu. Site listesi, sayfanın şifreli içerik isteğini bildiren olay ve `mediaKeys` birlikte kullanılır.
+- Bu sitelerde kayıtlı ses ya da ses ayarı varsa popup'u açınca **Güçlü mod** kendiliğinden devreye girer (tarayıcı kuralı gereği simgeye tıklamak gerekir).
+
 ## v1.6.0
 - **Otomatik sinema modu:** OYNATMA sekmesinde yeni anahtar. Video sayfası açılınca YouTube'un sinema moduna geçer; zaten sinemadaysa ya da pencere darsa dokunmaz.
 - **Sonraki videoyu otomatik oynatma:** YouTube'un "Otomatik oynat" anahtarını kapatır.

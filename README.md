@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.6.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.0.0-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -72,16 +72,31 @@
 - **Klavye kısayolları:** `Alt+Shift+↑` / `↓` sesi ±%25 değiştirir, `Alt+Shift+0` %100'e sıfırlar; sayfada küçük bir ses göstergesi çıkar. Tuşlar `chrome://extensions/shortcuts` sayfasından değiştirilebilir.
 - **Kayıtlı ses:** Sesi ve ekolayzırı ayarla, **TÜM SİTELER İÇİN KAYDET** ya da **BU SİTE İÇİN KAYDET**'e bas. Kaydettiğin ayar, açtığın her yeni sayfada kendiliğinden uygulanır; tarayıcıyı kapatıp açsan da kalır. Site kaydı, tüm siteler kaydından önce gelir. Bir sekmede elle değiştirirsen o sekme kendi ayarını kullanır; **%100'e sıfırla** o sekmede kaydı kapatır. Kayıtlar × ile silinir ve ayar yedeğine dahildir.
 - **Uyarısız mod:** Ses doğrudan sayfadaki videoya uygulanır, "bu sekme paylaşılıyor" uyarısı çıkmaz. Ayar, sayfa yenilense de o sekmede kalır. YouTube, Twitch, Kick ve çoğu sitede çalışır.
-- **Güçlü mod:** Spotify, Netflix gibi şifreli seslerde kendiliğinden devreye girer.
+- **Güçlü mod:** Netflix, Prime Video, Disney+, Max, Hulu, Apple TV, Spotify gibi şifreli (DRM) sitelerde uyarısız mod videoya hiç bağlanmaz (bağlansa ses susar). Bu sitelerde kayıtlı ses ya da ses ayarı varsa popup'u açınca Güçlü mod kendiliğinden devreye girer; tarayıcı kuralı gereği simgeye tıklamak gerekir.
+- **Güçlü modda tam ekran:** Chrome, sekme sesi yakalanırken tam ekranı yalnızca sekme alanında gösterir. Eklenti, yakalanan sekmede tam ekran açılınca pencereyi de tam ekrana alır, kapanınca eski durumuna döndürür.
 - **Ses dengeleyici:** Kapalı / Yumuşak / Güçlü. Videolar arası ses farkını eşitler, ani yüksek sesleri bastırır. Açıkken ses çalan her videoya uygulanır ve sekme ses çubuğuyla birlikte çalışır. Şifreli seslerde uyarısız modda çalışmaz.
 
 ### ⏩ Oynatma
-- **Hız hafızası:** 0.75× – 4× arasında seçtiğin hız her videoda korunur.
+- **Hız hafızası:** 0.75× – 16× arasında seçtiğin hız her videoda korunur (popup'ta hazır düğmeler 16×'e kadar).
+- **Fare tekerleği:** (varsayılan kapalı) Oynatıcının üstünde `Alt`+tekerlek sesi %5, `Shift`+tekerlek hızı 0.25× değiştirir.
+- **Oynatıcıda iki düğme:** ekran görüntüsü (video karesini PNG indirir) ve döngü. Şifreli (DRM) videolarda kare alınamayabilir.
+- **Shorts'u gizle:** (varsayılan kapalı) ana sayfa, arama ve yan menüdeki Shorts bölümlerini saklar.
+- **Arka planda duraklat:** (varsayılan kapalı) başka sekmeye geçince videoyu durdurur, dönünce yalnızca kendi durdurduysa sürdürür; küçük pencerede (PiP) dokunmaz.
+- **Takılan bilgisayar için (deneysel):** H.264 kullan ya da 60 FPS biçimlerini kapat. Sayfa yenilenince geçerli olur; kaliteyi düşürebilir, varsayılan kapalı.
 - **Kanal başına ses hafızası:** Her YouTube kanalı için ses seviyesini hatırlar.
 - **Otomatik sinema modu:** Video sayfası açılınca geniş oynatıcıyla (sinema modu) başlar. Zaten sinema modundaysa ya da pencere darsa (YouTube düğmeyi gizler) dokunmaz.
 - **Sonraki videoyu otomatik oynatma:** YouTube'un "Otomatik oynat" anahtarını kapatır; video bitince kendiliğinden başka videoya geçmez.
   - İkisi de her video için bir kez uygulanır; sonra elle değiştirirsen karışmaz. Reklam sürerken bekler. Shorts ve gömülü videolarda çalışmaz.
 - **Otomatik altyazı:** Video açılınca seçtiğin dilde altyazıyı açar. O dilde yoksa otomatik altyazıyı, o da yoksa (istersen) YouTube'un çevirisini dener. Boyut ayarlanabilir. Her video için bir kez uygulanır; elle kapatırsan karışmaz. Shorts ve altyazısız videoda çalışmaz.
+
+### 📡 Yayın (canlı yayınlar)
+- **CANLI / gecikme düğmesi:** Canlı yayında oynatıcıya düğme eklenir. Canlıdaysan "● CANLI", gerideysen "⏭ -12s" yazar; tıklayınca canlı uca atlar.
+- **Otomatik yetiş:** (varsayılan kapalı) Seçtiğin eşikten (5/8/15/30 sn) fazla geride kalınca hızı 1.08×'e çıkarır, yetişince 1×'e döndürür. Hızı sen değiştirirsen ya da yayını duraklatırsan karışmaz. Yetişme hızını 1.05× / 1.08× / 1.15× arasından seçebilirsin.
+- **Duraklatıp dönünce canlıya at:** (varsayılan kapalı) 10 sn'den uzun durdurup devam edersen yayının güncel yerine geçer.
+- **Kısayol:** `Alt+Shift+L` canlı yayında canlıya atlar.
+- **Canlı durum satırı:** Yayın sekmesinin üstünde yayından kaç saniye geride olduğun ve yetişip yetişmediğin yazar.
+- **Canlı yayın kalitesi:** Canlıda normal kurallardan ayrı bir kalite hedefi seçebilirsin (varsayılan: kapalı).
+- Bu ayarlar yalnızca canlı yayında çalışır. Gecikme, oynatıcının izin verdiği canlı uca göre hesaplanır; yayıncının kendi gecikme ayarını değiştirmez.
 
 ### 🎨 Görüntü
 - **Canlı / Sinema / Gece / Keskin** hazır ayarları ya da parlaklık, kontrast, doygunluk ve keskinlik ile kendi ayarın.
@@ -145,7 +160,13 @@ Tarayıcılar, kullanıcı sayfaya hiç tıklamadan ses işlemeye izin vermez. S
 <details>
 <summary><b>"Bu sekme paylaşılıyor" uyarısı çıktı</b></summary>
 
-Site sesi şifrelediği için (Spotify, Netflix vb.) eklenti Güçlü moda geçti. Uyarıyı kaldırmak için sesi sıfırla ya da **UYARISIZ MODA DÖN**'e bas.
+Site sesi şifrelediği için (Spotify, Netflix, Prime Video vb.) eklenti Güçlü moda geçti. Uyarıyı kaldırmak için sesi sıfırla ya da **UYARISIZ MODA DÖN**'e bas.
+</details>
+
+<details>
+<summary><b>Netflix / Prime Video'da tam ekran açılmıyor ya da pencere küçük kalıyor</b></summary>
+
+Güçlü modda Chrome tam ekranı yalnızca sekme içinde gösterir. v1.6.2'den itibaren eklenti pencereyi de tam ekrana alır. Bu davranış sahte sayfalarla denendi; gerçek Netflix ve Prime Video ile ve Brave/Opera'da denenmedi. Sorun yaşarsan Chrome'un kendi tam ekran tuşunu (F11) kullanabilirsin.
 </details>
 
 <details>
