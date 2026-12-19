@@ -7,6 +7,7 @@
   <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition">Premium</a> ·
   <a href="https://github.com/Hawknq/VOID-Quality">Quality</a> ·
   <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
+  <a href="https://github.com/Hawknq/void-capture">Capture</a> ·
   <a href="https://hawkingunion.space">Botlar</a> ·
   <a href="https://discord.gg/hawkingunion">Discord</a>
 </p>
@@ -41,9 +42,9 @@
 | :---: | :---: | :---: |
 | <img src="images/01-kalite.png" width="250"> | <img src="images/02-ses.png" width="250"> | <img src="images/04-goruntu.png" width="250"> |
 
-| Oynatma | Genel |
-| :---: | :---: |
-| <img src="images/03-oynatma.png" width="250"> | <img src="images/05-genel.png" width="250"> |
+| Oynatma | Yayın | Genel |
+| :---: | :---: | :---: |
+| <img src="images/03-oynatma.png" width="250"> | <img src="images/06-yayin.png" width="250"> | <img src="images/05-genel.png" width="250"> |
 
 > Ekran görüntülerindeki video başlıkları ve sekmeler örnek veridir.
 
