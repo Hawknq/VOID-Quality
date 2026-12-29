@@ -19,7 +19,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.0.0-22b8f0?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.1.0-22b8f0?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22b8f0?style=for-the-badge">
@@ -102,6 +102,7 @@
 ### 🎨 Görüntü
 - **Canlı / Sinema / Gece / Keskin** hazır ayarları ya da parlaklık, kontrast, doygunluk ve keskinlik ile kendi ayarın.
 - Popup içinde canlı önizleme.
+- **YouTube dışında da çalışır:** diğer sitelerdeki videolara da aynı ayarlar uygulanır; **YouTube dışında da uygula** anahtarıyla kapatılabilir. Şifreli videolarda ve bazı web oynatıcılarında keskinlik uygulanmaz.
 
 ### ⚙️ Genel
 - **Shorts**, **gömülü videolar** ve **mini oynatıcı** desteği.
@@ -137,7 +138,7 @@ Sayfaları yenilemene gerek yok, eklenti açık sekmelere kendiliğinden bağlan
 | --- | --- |
 | Depolama | Ayarları, sekme ses seviyelerini ve kayıtlı sesi (site adı + ses/ekolayzır değeri) kaydetmek |
 | Sekmeler | Ses çalan sekmeleri listelemek |
-| Tüm siteler | Sayfadaki sese ses ayarı uygulamak (kalite özellikleri yalnızca youtube.com'da çalışır) |
+| Tüm siteler | Sayfadaki videoya ses ve görüntü ayarı uygulamak (kalite, hız ve altyazı yalnızca youtube.com'da çalışır) |
 | Betik ekleme | Kurulumdan önce açık olan sekmelere bağlanmak |
 | Sekme sesi yakalama | Yalnızca Güçlü mod için |
 

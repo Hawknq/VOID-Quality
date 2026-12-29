@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## v2.1.0
+- **Görüntü iyileştirme artık YouTube dışında da çalışır.** Görüntü sekmesindeki "YouTube dışında da uygula" anahtarıyla kapatılabilir.
+- **Ses kesilmesi düzeltildi:** videosu başka sunucuya yönlendirilen sitelerde ses ayarı sesi tamamen kesiyordu.
+- **Web bileşeni içindeki oynatıcılar** (shadow DOM) artık ses ayarında bulunuyor.
+- Popup, YouTube dışındaki sekmede neyin çalıştığını yazıyor.
+- Kalite, hız, altyazı ve yayın özellikleri yalnızca YouTube'da. Chrome'da yerel test sayfalarıyla denendi; Brave, Opera ve gerçek sitelerle denenmedi.
+
 ## v2.0.0
 - **Canlı arayüz:** Popup başlığındaki logoda kalite çubukları sırayla yükselir; sekme geçişleri yumuşak, düğmelere basış hissi eklendi. Sistemde "hareketi azalt" açıksa hepsi kapanır.
 - **Kanala özel ayarlar:** Kalite sekmesinde kanal adıyla kayıt; o kanalın videolarında kendi kalite, hız, intro ve outro atlama değerleri geçerli olur.
