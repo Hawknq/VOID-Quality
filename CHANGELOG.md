@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v2.2.1
+- 🎨 Yeni logo (gösterge) ve kırmızı tema
+- 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
+
 ## v2.2.0
 - 🚫 "Bu sitede kapat" anahtarı
 - 🎚️ Oyun, Film ve Müzik ekolayzırları (5 bant)
