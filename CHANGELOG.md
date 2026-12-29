@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## v2.2.0
+- 🚫 "Bu sitede kapat" anahtarı
+- 🎚️ Oyun, Film ve Müzik ekolayzırları (5 bant)
+- 🌙 Gece modu: saat gelince ses ve parlaklık kısılır
+- 🔍 Yakınlaştır / 21:9 siyah bant kırpma
+- ⚡ Tek ekranlık hızlı görünüm
+- 🔵 Mavi tema, İngilizce, yeni sürüm bildirimi
+
 ## v2.1.1
 - Popup başka sitelerde artık "YouTube sekmesi açık değil" demiyor; sitenin adını ve neyin çalıştığını gösteriyor.
 - Eklenti açıklaması ve depo sayfası güncellendi: ses ve görüntü YouTube dışında da çalışır.

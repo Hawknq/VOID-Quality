@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.1.1-22b8f0?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.2.0-22b8f0?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22b8f0?style=for-the-badge">
@@ -35,6 +35,15 @@
 </p>
 
 ---
+
+## 🆕 2.2.0 ile gelenler
+
+- 🚫 "Bu sitede kapat" anahtarı
+- 🎚️ Oyun, Film ve Müzik ekolayzırları (5 bant)
+- 🌙 Gece modu: saat gelince ses ve parlaklık kısılır
+- 🔍 Yakınlaştır / 21:9 siyah bant kırpma
+- ⚡ Tek ekranlık hızlı görünüm
+- 🔵 Mavi tema, İngilizce, yeni sürüm bildirimi
 
 <img src="images/t-ekran.png" alt="" width="100%">
 

@@ -1,11 +1,11 @@
 # VOID Quality — Gizlilik Politikası
 
-**Son güncelleme: 1 Aralık 2026**
+**Son güncelleme: 29 Aralık 2026**
 
 VOID Quality, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
 ## Kısaca
-**VOID Quality hiçbir veri toplamaz ve hiçbir yere veri göndermez.** Eklentinin kendi sunucusu yoktur; analiz, reklam veya takip aracı kullanmaz.
+**VOID Quality hiçbir veri toplamaz ve toplanan hiçbir veriyi geliştiriciye göndermez.** Eklentinin kendi sunucusu yoktur; analiz, reklam veya takip aracı kullanmaz.
 
 ## Tarayıcınızda saklananlar
 Aşağıdakiler yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local`) tutulur ve cihazınızdan çıkmaz:
@@ -22,6 +22,9 @@ Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 - **Sekme sesi yakalama:** Yalnızca Güçlü modda, sesi o anda işlemek için. Ses kaydedilmez.
 - **Offscreen belge:** Güçlü modda ses işlemenin arka planda çalışabilmesi için.
 - **Depolama:** Yukarıdaki ayarları saklamak için.
+
+## Sürümle gelen ağ istekleri
+- **Yeni sürüm kontrolü:** 12 saatte bir bu deponun `version.json` dosyası GitHub'dan (raw.githubusercontent.com) okunur. Veri gönderilmez; Hakkında penceresinden kapatılabilir.
 
 ## Üçüncü taraflar
 Eklenti YouTube, Twitch, Kick gibi sitelerde çalışır ama bu sitelere sizin adınıza ek veri göndermez. Bu siteler kendi gizlilik politikalarına tabidir.
