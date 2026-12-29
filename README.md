@@ -13,13 +13,14 @@
 </p>
 
 <p align="center">
-  <b>YouTube kalite ve sekme ses kontrolü</b> · Chrome / Brave / Opera eklentisi<br>
-  FPS'e göre otomatik kalite, her sekmeye ayrı %600 ses, ses dengeleyici, otomatik altyazı, hız ve ses hafızası, görüntü iyileştirme.
+  <b>Ses, görüntü ve kalite kontrolü</b> · Chrome / Brave / Opera eklentisi<br>
+  <b>Her sitede:</b> sekme başına %600'e kadar ses, ses dengeleyici, görüntü iyileştirme.<br>
+  <b>YouTube'da ayrıca:</b> FPS'e göre otomatik kalite, hız ve kanal ses hafızası, otomatik altyazı.
 </p>
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.1.0-22b8f0?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.1.1-22b8f0?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22b8f0?style=for-the-badge">

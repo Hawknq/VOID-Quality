@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v2.1.1
+- Popup başka sitelerde artık "YouTube sekmesi açık değil" demiyor; sitenin adını ve neyin çalıştığını gösteriyor.
+- Eklenti açıklaması ve depo sayfası güncellendi: ses ve görüntü YouTube dışında da çalışır.
+
 ## v2.1.0
 - **Görüntü iyileştirme artık YouTube dışında da çalışır.** Görüntü sekmesindeki "YouTube dışında da uygula" anahtarıyla kapatılabilir.
 - **Ses kesilmesi düzeltildi:** videosu başka sunucuya yönlendirilen sitelerde ses ayarı sesi tamamen kesiyordu.
