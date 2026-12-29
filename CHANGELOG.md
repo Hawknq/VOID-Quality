@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v2.2.3
+- 🛠️ Güçlü mod açıkken "Bu sitede kapat" ve gece modu artık sese de uygulanır
+- 🛠️ Güçlü modda ses dengeleyici iki kez uygulanmıyor
+
 ## v2.2.2
 - 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
 
