@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v2.2.2
+- 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
+
 ## v2.2.1
 - 🎨 Yeni logo (gösterge) ve kırmızı tema
 - 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
