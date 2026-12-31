@@ -43,14 +43,11 @@
 
 <img src="images/t-ekran.png" alt="" width="100%">
 
+<p align="center"><img src="images/p-kalite.png" alt="Kalite ve ses" width="100%"></p>
 
-| Kalite | Ses | Görüntü |
-| :---: | :---: | :---: |
-| <img src="images/01-kalite.png" width="250"> | <img src="images/02-ses.png" width="250"> | <img src="images/04-goruntu.png" width="250"> |
+<p align="center"><img src="images/p-oynatma.png" alt="Oynatma ve canlı yayın" width="100%"></p>
 
-| Oynatma | Yayın | Genel |
-| :---: | :---: | :---: |
-| <img src="images/03-oynatma.png" width="250"> | <img src="images/06-yayin.png" width="250"> | <img src="images/05-genel.png" width="250"> |
+<p align="center"><img src="images/p-goruntu.png" alt="Görüntü ve genel ayarlar" width="100%"></p>
 
 > Ekran görüntülerindeki video başlıkları ve sekmeler örnek veridir.
 
