@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.2.3-ff3346?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.2.4-ff3346?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff3346?style=for-the-badge">
@@ -36,10 +36,9 @@
 
 ---
 
-## 🆕 2.2.3 ile gelenler
+## 🆕 2.2.4 ile gelenler
 
-- 🛠️ Güçlü mod açıkken "Bu sitede kapat" ve gece modu artık sese de uygulanır
-- 🛠️ Güçlü modda ses dengeleyici iki kez uygulanmıyor
+- 🛠️ Sayfaya tıklanmadan ses motoru açılmaya çalışılmıyor; "AudioContext" uyarıları birikmiyor
 
 
 <img src="images/t-ekran.png" alt="" width="100%">
@@ -115,7 +114,7 @@
 - **Shorts**, **gömülü videolar** ve **mini oynatıcı** desteği.
 - Video köşesinde kalite yazısı (OSD).
 - **Ayar yedeği:** Ayarları kopyala, başka tarayıcıda yapıştırıp yükle (veri dışarı gönderilmez).
-- Koyu, sade **VOID** tasarımı ve tamamen Türkçe arayüz.
+- Koyu, sade **VOID** tasarımı ve Türkçe / İngilizce arayüz.
 
 <img src="images/t-kurulum.png" alt="" width="100%">
 

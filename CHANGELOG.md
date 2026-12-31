@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v2.2.4
+- 🛠️ Sayfaya tıklanmadan ses motoru açılmaya çalışılmıyor; "AudioContext" uyarıları birikmiyor
+
 ## v2.2.3
 - 🛠️ Güçlü mod açıkken "Bu sitede kapat" ve gece modu artık sese de uygulanır
 - 🛠️ Güçlü modda ses dengeleyici iki kez uygulanmıyor
