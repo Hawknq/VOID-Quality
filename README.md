@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.2.4-ff3346?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.3.0-ff3346?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff3346?style=for-the-badge">
@@ -36,9 +36,11 @@
 
 ---
 
-## 🆕 2.2.4 ile gelenler
+## 🆕 2.3.0 ile gelenler
 
-- 🛠️ Sayfaya tıklanmadan ses motoru açılmaya çalışılmıyor; "AudioContext" uyarıları birikmiyor
+- 💾 **Ayar yedeği:** Hakkında penceresinden yedekle, geri yükle
+- 🛡️ Sayfadan gelen hız ve ses değerleri sınır kontrolünden geçiyor
+- 🐞 Ses değiştirip hemen ayar değiştirince kanalın ses kaydı kaybolmuyor
 
 
 <img src="images/t-ekran.png" alt="" width="100%">

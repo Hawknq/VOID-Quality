@@ -1,6 +1,6 @@
 # VOID Quality — Gizlilik Politikası
 
-**Son güncelleme: 29 Aralık 2026**
+**Son güncelleme: 2 Ocak 2027**
 
 VOID Quality, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
@@ -34,6 +34,9 @@ Eklenti çocuklardan bilerek veri toplamaz. Zaten hiçbir kişisel veri toplamam
 
 ## Değişiklikler
 Bu metin, ürün veya yasal gereklilikler değiştiğinde güncellenebilir. Güncel hali her zaman bu depodadır; en üstteki tarih değiştirilir.
+
+## Ayar yedeği
+"Ayarları yedekle" dediğinde ayarların cihazına bir dosya olarak iner; hiçbir yere gönderilmez. Dosya yalnızca sen "Yedekten yükle" ile seçtiğinde okunur.
 
 ## İletişim ve haklarınız
 6698 sayılı KVKK ve (geçerli olduğu yerlerde) GDPR kapsamındaki haklarınız ve tüm sorularınız için:

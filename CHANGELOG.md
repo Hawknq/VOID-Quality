@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## v2.3.0
+- 💾 Ayar yedeği: Hakkında penceresinden yedekle, geri yükle
+- 🛡️ Sayfadan gelen hız ve ses değerleri sınır kontrolünden geçiyor
+- 🐞 Ses değiştirip hemen ayar değiştirince kanalın ses kaydı kaybolmuyor
+
 ## v2.2.4
 - 🛠️ Sayfaya tıklanmadan ses motoru açılmaya çalışılmıyor; "AudioContext" uyarıları birikmiyor
 
